@@ -27,7 +27,6 @@ in {
     inputs.android-nixpkgs.packages.${pkgs.system}.cmake-3-22-1
   ];
 
-  languages.javascript.npm.enable = lib.mkForce false;
   languages.javascript.pnpm.enable = true;
 
   enterShell =
