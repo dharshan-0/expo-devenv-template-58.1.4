@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=https://devenv.sh/devenv.schema.json
+inputs:
+  android-nixpkgs:
+    url: github:tadfisher/android-nixpkgs
+    inputs:
+      nixpkgs:
+        follows: nixpkgs
+  nixpkgs-gradle-9-4-1:
+    url: github:NixOS/nixpkgs/4a29d733e8a7d5b824c3d8c958a946a9867b3eb2
+  nixpkgs:
+    url: github:cachix/devenv-nixpkgs/rolling
